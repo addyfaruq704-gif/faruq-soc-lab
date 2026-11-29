@@ -1,0 +1,15 @@
+From: "Safaricom Support" <support@safaric0m-support.co.ke>
+To: faruq@gmail.com
+Subject: URGENT: Your M-PESA Account Will Be Blocked Today!
+Reply-To: mpesa-verify@evil-domain.com
+Received: from evil-domain.com (185.220.101.5)
+
+Dear Customer,
+
+Your M-PESA account has been flagged for suspicious activity.
+Click here to verify immediately or lose access:
+http://safaricom-verify-login.net/mpesa/login?user=faruq
+
+Do NOT share this with anyone.
+
+- Safaricom Team

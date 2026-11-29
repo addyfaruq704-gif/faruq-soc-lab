@@ -1,0 +1,2 @@
+PHISHING: Analyzed phishing_sample.eml - Sender micros0ft-secure.com spoofed (0 not O) - IP 45.155.204.10 - Link bit.ly shortener - Urgency + Password request - Verdict: TRUE POSITIVE - Block sender, Block domain, Reset if clicked
+PHISHING: Indicators - Typosquatting, URL shortener, Urgency, HTTP not HTTPS, Mismatched Return-Path

@@ -1,0 +1,10 @@
+PENTEST REPORT - Day 1 Recon
+Target: 127.0.0.1 (MY OWN LAB - Authorized)
+Tester: FARUQ
+Date: 18 Nov 2026
+Scope: Localhost only
+Method: Nmap -F, Nmap -sV
+Findings: [paste your open ports here]
+Risk: Lab only - No external target touched
+Findings: Port 8080 OPEN - Python http.server - My own lab server
+Banner: SimpleHTTP/0.6 Python/3.13.13 - Version disclosed

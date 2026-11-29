@@ -1,0 +1,32 @@
+
+PENTEST PORTFOLIO - FARUQ ADDY
+Ethical Hacker | Defensive Security Lab
+Location: Kapsabet, Kenya
+All labs done on own device, authorized only.
+
+
+PHASE 3 - XSS (Cross-Site Scripting)
+- Built vulnerable web app on localhost
+- Injected script, executed in browser
+- Fix: Input sanitization, CSP, encode output
+
+PHASE 4 - NETWORK SNIFFING
+- Built Python sniffer on port 8000
+- Captured: user=faruq&pass=hacked123 in plain text over HTTP
+- Fix: HTTPS only, HSTS, VPN on public WiFi
+
+PHASE 5 - PASSWORD CRACKING
+- Created own MD5 hash, cracked with dictionary attack
+- Weak password hacked123 cracked in 7 tries
+- Strong password NOT cracked
+- Fix: Long unique passwords + MFA + Password Manager
+
+PHASE 6 - PHISHING
+- Built local Instagram clone on port 8081
+- Captured: user=faruq&pass=myinstagram123 via trust
+- Fix: Check URL domain, ignore urgency, verify sender, MFA
+
+SKILLS PROVEN:
+Python, HTTP, Termux / Linux, Web Security, Social Engineering Defense, Reporting
+
+NEXT GOAL: TryHackMe, Bug Bounty, SOC Analyst

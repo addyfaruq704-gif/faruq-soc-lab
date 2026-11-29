@@ -1,0 +1,6 @@
+VERDICT: PHISHING - CONFIRMED
+Confidence: HIGH
+Reason: Typosquatting (safaric0m), Reply-To mismatch, fake domain, urgency tactic
+Action: BLOCK IP 185.220.101.5, BLOCK domains, DO NOT CLICK
+Analyst: FARUQ
+Date: 18 Nov 2026

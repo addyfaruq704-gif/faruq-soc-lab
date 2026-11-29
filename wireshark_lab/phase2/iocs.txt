@@ -1,0 +1,10 @@
+=== IOC EXTRACTION ===
+--- IPs ---
+185.220.101.5
+--- Domains ---
+evil-domain.com
+gmail.com
+safaric0m-support.co.ke
+safaricom-verify-login.net
+--- URLs ---
+http://safaricom-verify-login.net/mpesa/login?user=faruq

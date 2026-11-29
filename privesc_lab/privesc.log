@@ -1,0 +1,2 @@
+PRIVESC: Checked SUID binaries, sudo -l, PATH hijack - Created /tmp/pwn/ls exploit - PATH hijack successful - If root runs vulnerable script, attacker gets root
+PRIVESC: Mitigation - Use absolute paths, Remove SUID, Least privilege, No NOPASSWD ALL

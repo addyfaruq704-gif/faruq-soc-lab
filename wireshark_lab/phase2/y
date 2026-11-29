@@ -1,0 +1,22 @@
+
+clear
+echo -e "\e[1;31m[ BYPASSING SECURITY LAYERS... ]"
+echo -e "\e[1;31m[ ROOT ACCESS : GRANTED ]"
+sleep 0.5
+echo ""
+echo -e "\e[1;31m"
+figlet -f big FARUQ
+echo -e "\e[1;31m[  SYSTEM SECURED BY FARUQ  ]"
+echo ""
+echo -e "\e[1;31m> Decrypting: [##########] OK"
+echo -e "\e[1;31m=========================================="
+echo -e "\e[1;31mSTATUS     : \e[1;37mCOMPROMISED"
+echo -e "\e[1;31mOPERATOR   : \e[1;37mFARUQ"
+echo -e "\e[1;31mACCESS     : \e[1;37mROOT / ADMIN"
+echo -e "\e[1;31mDEVICE     : \e[1;37mSECURE-NODE-01"
+echo -e "\e[1;31mKERNEL     : \e[1;37mfaruq-kernel-6.6"
+echo -e "\e[1;31mNETWORK    : \e[1;37mENCRYPTED"
+echo -e "\e[1;31mTIME       : \e[1;37m$(date +%H:%M:%S)"
+echo -e "\e[1;31mDATE       : \e[1;37m$(date +%d-%m-%Y)"
+echo -e "\e[1;31m=========================================="
+echo -e "\e[1;31m[ WARNING ]"
