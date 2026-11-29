@@ -1,21 +1,55 @@
-# FARUQ SOC LAB v5 - Built on Android Termux
+# FARUQ SOC LAB - Built on Android Termux
 
-Built by Faruq Addy | Eldoret, Kenya | Nov 2026
+**Faruq Addy | Kapsabet, Kenya | Aspiring SOC Analyst**
+Built entirely on a phone. No Kali. No laptop. Just Termux + Python.
 
-## Detects 6 Attacks
-- Brute-Force (45.155.204.10)
-- Phishing (micros0ft spoof + bit.ly)
-- SQLi (OR 1=1)
-- Port Scan (45.155.204.10 scanned 22, 80, 443, 3306, 8080)
-- DDoS (185.220.101.4 - 1200 requests in 10s)
+## What I Built
+A full SOC Lab on Android that detects, blocks, and reports real attacks in a controlled lab environment.
 
-## Features
-- Auto-blocks attacker IPs
-- Auto-cleans blocklist - no duplicates (sort -u)
-- Generates incident reports
+## What I Did
 
-## Run
-./soc/run_soc.sh
+### 1. SOC Detection & Blocking
+- Monitored `auth.log` for brute-force attacks
+- Detected brute-force from IP `45.155.204.10`
+- Blocked the attacker IP
+- Wrote incident report to `reports/incident_001.txt`
 
-## Output
-SCAN COMPLETE - 5 ATTACKS DETECTED
+### 2. Network Sniffing Lab
+- Built Python sniffer on port 8000
+- Captured credentials over plain HTTP in lab
+- Learned why HTTPS matters
+
+### 3. Phishing Lab
+- Built local Instagram clone on port 8081 (lab only)
+- Captured credentials via trust / social engineering
+- Documented how to detect phishing
+
+### 4. Password Cracking Lab
+- Created MD5 hash in lab
+- Cracked weak password in 7 tries with wordlist
+- Strong password was NOT cracked - proves password strength works
+
+### 5. XSS Lab
+- Built vulnerable web app on localhost
+- Injected script successfully
+- Fixed it with sanitization + CSP
+
+## Repo Structure
+faruq-soc-lab/
+├── attacker/ - Simulated attacker scripts (lab only)
+├── victim/ - Simulated victim app (lab only)
+├── soc/ - Detection scripts
+├── reports/ - Incident reports
+└── README.md
+
+## Skills Proven
+Python | Linux / Termux | HTTP | Web Security | SOC Triage | Incident Reporting | Social Engineering Defense
+
+## Next Goal
+TryHackMe | LetsDefend SOC | Bug Bounty | Junior SOC Analyst Role
+
+## Disclaimer
+All labs were done on my own device, localhost only, with authorization. No real systems were attacked.
+
+---
+Connect: github.com/addyf704-gif
