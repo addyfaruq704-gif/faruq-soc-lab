@@ -1,0 +1,16 @@
+
+FARUQ ADDY - CYBERSEC CHEAT SHEET
+GitHub: github.com/addyfaruq704-gif/faruq-soc-lab
+
+PHASE 1 LINUX: pwd, ls -la, cd, cat, cp, mv, rm, mkdir, whoami, clear
+PHASE 1 NETWORK: IP = address, DNS = phonebook, PORT = door
+PORTS: 22=SSH, 80=HTTP, 443=HTTPS, 8000=My Lab, 8081=Phishing Lab
+TCP Handshake = SYN -> SYN-ACK -> ACK
+HTTP = plain text, HTTPS = encrypted
+PHASE 2 SOC: SIEM = Splunk, MITRE T1110 Brute Force, T1566 Phishing
+INCIDENT: Detect -> Contain -> Eradicate -> Recover -> Report
+MY INCIDENT: 45.155.204.10 brute force, blocked, wrote report
+PHASE 3 OWASP: A01 Access Control, A03 Injection (XSS + SQLi), A07 Broken Auth
+XSS: <script>alert(1)</script> Fix: sanitize + CSP
+SQLi: ' OR '1'='1 Fix: prepared statements
+PHISHING: Clone page, check URL, use MFA
