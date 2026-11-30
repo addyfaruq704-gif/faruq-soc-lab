@@ -1,0 +1,8 @@
+PHASE 1 - FARUQ ADDY
+IP = Device address. Example: 127.0.0.1 = localhost
+DNS = Phonebook, google.com -> IP
+PORT = Door. 80=HTTP, 443=HTTPS, 8000=My Lab, 8081=My Phishing Lab
+TCP 3-Way Handshake = SYN -> SYN-ACK -> ACK
+HTTP = Plain text, attacker can sniff password. I proved this in Phase 4 lab.
+HTTPS = Encrypted, attacker sees gibberish.
+Linux commands I know: pwd, ls, cd, cat, cp, git, python3, ping, nslookup
